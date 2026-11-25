@@ -13,7 +13,7 @@ carte() {
   return `
       <li class="carte">
         <h3>${this.statut}</h3>
-        <img src="images/${this.image}" alt="${this.nom}">
+        <img src="data/${this.image}" alt="${this.nom}">
         <h4>${this.nom}</h4>
         <p>Identité : ${this.identite}</p>
         <p>Pouvoirs : ${this.pouvoirs}</p>
