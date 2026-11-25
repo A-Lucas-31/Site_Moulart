@@ -19,7 +19,7 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 ## Le festival
 
 - **Thème :Les super héros**
-- **En une phrase :**
+- **En une phrase : les super héros**
 - **Blind test envisagé :** audio / vidéo — sur quoi ?
 
 ## Lancer le projet
