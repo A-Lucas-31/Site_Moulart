@@ -43,3 +43,14 @@ tout.innerHTML = liste.map((ev) => ev.carte()).join("");}
 tout.addEventListener("click", () => {
   afficher(perso);
 });
+
+
+function rechercherPersonnage() {
+  const search = document.querySelector("#search");
+}
+
+search.addEventListener("input", () => {
+
+  const mot = search.value.toLowerCase();
+  afficher(perso.filter((ev) => ev.nom.toLowerCase().includes(mot)));
+});
