@@ -1,8 +1,12 @@
 const perso = evenements.map((d) => new Evenement(d.statut, d.image, d.nom, d.identite, d.pouvoirs, d.univers, d.description));
 
+perso.sort(() => Math.random() - 0.5);
+
 const liste = document.querySelector("#perso");
 
 liste.innerHTML = perso.map((ev) => ev.carte()).join("");
+
+
 
 function afficher(liste) {
 const Marvel = document.querySelector("#perso");
