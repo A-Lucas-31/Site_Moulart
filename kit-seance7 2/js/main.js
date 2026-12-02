@@ -4,6 +4,7 @@ const liste = document.querySelector("#perso");
 
 liste.innerHTML = perso.map((ev) => ev.carte()).join("");
 
+
 function afficher(liste) {
 const Marvel = document.querySelector("#perso");
 Marvel.innerHTML = liste.map((ev) => ev.carte()).join("");}
