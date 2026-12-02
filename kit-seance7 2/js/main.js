@@ -1,14 +1,14 @@
-const programme = evenements.map((d) => new Evenement(d.statut, d.image, d.nom, d.identite, d.pouvoirs, d.univers, d.description));
+const perso = evenements.map((d) => new Evenement(d.statut, d.image, d.nom, d.identite, d.pouvoirs, d.univers, d.description));
 
-const liste = document.querySelector("#programme");
+const liste = document.querySelector("#perso");
 
-liste.innerHTML = programme.map((ev) => ev.carte()).join("");
+liste.innerHTML = perso.map((ev) => ev.carte()).join("");
 
-function afficher(){
+
 const Marvel = document.querySelector("#Marvel");
 
 Marvel.addEventListener("click", () => {
-  afficher(programme.filter((ev) => ev.carte === "Marvel"));
-})};
+  afficher(perso.filter((ev) => ev.univers === "Marvel"));
+});
 
 

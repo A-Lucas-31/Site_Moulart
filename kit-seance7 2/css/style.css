@@ -10,7 +10,7 @@ main {
   padding: 1rem;
 }
 
-#programme {
+#perso {
   list-style: none;
   padding: 0;
   display: grid;
@@ -18,17 +18,33 @@ main {
 }
 
 .carte {
-  border: 5px solid #000000;
+  border: 5px solid #ffffff;
   border-radius: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
-  background-size: cover;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)
+  ), url('/kit-seance7 2/data/images/fond.jpg');
   background-position: center;
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/kit-seance7 2/data/images/fond.jpg');
-  color: #000000;
+  background-size: cover;
+  color: #ffffff;
+  filter: blur(0px);
+  transition: filter 0.4s ease-in-out, transform 0.4s ease-in-out;
+}
+
+.carte:hover {
+  transform: scale(1.1);
+  filter: blur(0px);
+  z-index: 1;
+}
+
+body:has(.carte:hover) .carte:not(:hover) {
+  filter: blur(5px);
+  transform: scale(0.95);
 }
 
 ul {
