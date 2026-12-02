@@ -34,6 +34,7 @@ main {
   color: #ffffff;
   filter: blur(0px);
   transition: filter 0.4s ease-in-out, transform 0.4s ease-in-out;
+
 }
 
 .carte:hover {
@@ -49,6 +50,7 @@ body:has(.carte:hover) .carte:not(:hover) {
 
 ul {
   grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 50px;
 }
 
 
