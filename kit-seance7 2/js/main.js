@@ -51,6 +51,13 @@ tout.addEventListener("click", () => {
 
 function rechercherPersonnage() {
   const search = document.querySelector("#search");
+  const compteur = document.querySelector("#compteur");
+  compteur.innerHTML = liste.map((ev) => ev.carte()).join("");
+  if (liste.length === 0) {
+    compteur.textContent = "Aucun événement ne correspond";
+  } else {
+    compteur.textContent = liste.length + " événements";
+  }
 }
 
 search.addEventListener("input", () => {
@@ -58,3 +65,4 @@ search.addEventListener("input", () => {
   const mot = search.value.toLowerCase();
   afficher(perso.filter((ev) => ev.nom.toLowerCase().includes(mot)));
 });
+
