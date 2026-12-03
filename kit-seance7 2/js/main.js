@@ -48,15 +48,16 @@ tout.addEventListener("click", () => {
   afficher(perso);
 });
 
-
-function rechercherPersonnage() {
   const search = document.querySelector("#search");
   const compteur = document.querySelector("#compteur");
-  compteur.innerHTML = liste.map((ev) => ev.carte()).join("");
-  if (liste.length === 0) {
-    compteur.textContent = "Aucun événement ne correspond";
+
+function rechercherPersonnage(listePerso) {
+  liste.innerHTML = listePerso.map((ev) => ev.carte()).join("");
+
+if (listePerso.length === 0) {
+    compteur.textContent = "Aucun personnage ne correspond";
   } else {
-    compteur.textContent = liste.length + " événements";
+    compteur.textContent = listePerso.length + " personnage(s)";
   }
 }
 
@@ -66,3 +67,14 @@ search.addEventListener("input", () => {
   afficher(perso.filter((ev) => ev.nom.toLowerCase().includes(mot)));
 });
 
+/*
+function afficher(compteur) {
+  const num = document.querySelector("#compteur");
+  num.innerHTML = compteur.map((ev) => ev.carte()).join("");
+  if (liste.length === 0) {
+    num.textContent = "Aucun événement ne correspond";
+  } else {
+    num.textContent = liste.length + " événements";
+  }
+}
+  */
