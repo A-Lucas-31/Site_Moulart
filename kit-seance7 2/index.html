@@ -7,18 +7,33 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Nom du festival</h1>
-  </header>
+
+<header>
+    <a href="#" class="logo">
+        MULTI<span>VERSE</span>
+        <small>FESTIVAL</small>
+    </a>
+
+</header>
+
+<section class="hero">
+    <p>DEUX UNIVERS. UN FESTIVAL.</p>
+    <h1>Au-delà du <span>Multivers.</span></h1>
+    <p>Explorez les univers Marvel et DC Comics.</p>
+</section>
 
   <main>
-    <h2>Programme</h2>
+    <h2>Les personnages</h2>
+    <section id="cherche">
     <input type="text" id="search" placeholder="Rechercher un personnage...">
+    </section>
+    <section id="filtre">
     <button type="button" id="tout">Tout afficher</button>
     <button type="button" id="Marvel">Marvel</button>
     <button type="button" id="DC">DC Comics</button>
     <button type="button" id="Héros">Super Héros</button>
     <button type="button" id="Villains">Villains</button>
+    </section>
     <p id="compteur"></p>
     <ul id="perso"></ul>
     
@@ -30,4 +45,31 @@
   <script src="data/evenements.js"></script>
   <script src="js/main.js"></script>
 </body>
+
+<footer id="footer">
+    <div class="footer-content">
+
+        <div>
+            <h2>MULTI<span>VERSE</span></h2>
+            <p>Deux univers. Des héros. Des légendes.</p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="#">Accueil</a>
+            <a href="#programme">Personnages</a>
+        </div>
+
+        <div>
+            <h3>Informations</h3>
+            <p>Projet étudiant - BUT MMI</p>
+            <p>Univers Marvel & DC Comics</p>
+        </div>
+
+    </div>
+
+    <div class="bas">
+        © 2026 Multiverse Festival — Projet non officiel.
+    </div>
+</footer>
 </html>

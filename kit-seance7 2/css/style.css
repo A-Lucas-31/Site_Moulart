@@ -15,7 +15,7 @@ main {
   list-style: none;
   padding: 0;
   display: grid;
-  gap: 1rem;
+  gap: 3rem;
 }
 
 .carte {
@@ -68,4 +68,217 @@ p {
   margin: 0.5rem;
   text-align: center;
   color: #ffffff;
+}
+
+/* header */
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@400;600;700;900&display=swap');
+
+body {
+    margin: 0;
+    background: #0b0b10;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    background: #0b0b10;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-family: 'Bangers', cursive;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ef3340;
+}
+
+.logo small {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 8px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ef3340;
+}
+
+.hero {
+    padding: 30px 5%;
+    background: linear-gradient(
+        120deg, #39121a, #0b0b10, #102447
+    );
+}
+
+.hero h1 {
+    font-family: 'Bangers', cursive;
+    font-size: clamp(45px, 6vw, 90px);
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #ef3340;
+}
+
+.hero p {
+    color: #bcbcbc;
+}
+
+
+
+/* footer */
+
+footer {
+    background: #08080c;
+    border-top: 1px solid #333;
+    padding: 50px 5% 20px;
+    margin-top: 80px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer h2 {
+    font-family: 'Bangers', cursive;
+    font-size: 35px;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer h2 span {
+    color: #ef3340;
+}
+
+footer p,
+footer a {
+    color: #999;
+    font-size: 14px;
+}
+
+footer a {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #ef3340;
+}
+
+.bas {
+    border-top: 1px solid #333;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+}
+
+
+/*bouton*/
+
+button {
+    background: #191920;
+    color: white;
+    border: 1px solid #41414a;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: white;
+    color: black;
+    transform: translateY(-4px);
+}
+
+#Marvel {
+    border-color: #ef3340;
+    color: #ef3340;
+}
+
+#Marvel:hover {
+    background: #ef3340;
+    color: white;
+    box-shadow: 0 0 20px #ef334060;
+}
+
+#DC {
+    border-color: #3478f6;
+    color: #3478f6;
+}
+
+#DC:hover {
+    background: #3478f6;
+    color: white;
+    box-shadow: 0 0 20px #3478f660;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+input[type="text"],
+input[type="search"] {
+    background: #191920;
+    border: 1px solid #41414a;
+    border-radius: 6px;
+    padding: 12px 20px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    outline: none;
+    width: 60%;
+}
+
+input:focus {
+    border-color: #ef3340;
+    box-shadow: 0 0 15px #ef334030;
+}
+
+h2 {
+    font-family: 'Bangers', cursive;
+    font-size: 40px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-left: 5px solid #ef3340;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+
+#filtre {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
 }
